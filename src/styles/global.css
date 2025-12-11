@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Lexend+Mega:wght@100..900&family=Major+Mono+Display&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Major+Mono+Display&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -12,5 +12,22 @@
 }
 
 html {
-  @apply font-aegean;
+  @apply font-inter;
+}
+
+.section-title {
+  @apply text-center font-aegean text-xl uppercase tracking-widest;
+}
+
+.button {
+  @apply inline-flex w-full items-center justify-center bg-primary px-8 py-4 text-center font-aegean text-sm uppercase tracking-widest text-white;
+}
+
+label {
+  @apply mb-2 w-full text-lg text-white;
+}
+
+input,
+select {
+  @apply border-b border-neutral-500;
 }
