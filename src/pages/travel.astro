@@ -1,0 +1,53 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+  <div class="relative h-[600px] bg-[url('/images/landscape.webp')] bg-cover bg-center">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div
+      class="relative z-10 flex h-full flex-col items-center justify-start gap-4 pt-20 text-white"
+    >
+      <h1 class="text-center font-aegean text-3xl uppercase tracking-widest">a Coruña</h1>
+      <h2 class="font-aegean">Cómo llegar, dónde dormir</h2>
+    </div>
+  </div>
+  <div class="flex flex-col gap-6 py-8">
+    <section class="px-8">
+      <h2 class="pb-4 font-aegean text-lg">Como llegar</h2>
+      <h3 class="py-4">En coche</h3>
+      <p class="py-2 text-sm">
+        Desde Mallorca: Vais a tener que salir de la isla en avión o en ferri, no teneis otra
+        opción. Después una vez en la península, si vais en vuestro coche pues es cuestión de salir
+        del ferri y conducir a la otra punta del país. Se puede desembarcar en Barcelona o en Denia,
+        pero esto vosotros ya lo sabéis... Dice Jose Manuel que es más rápido desde Denia, yo creo
+        que pasadas las 9 horas de viaje ya da igual 15 minutos más o menos. Una vez cerca de
+        Galicia hay que ir dirección Coruña y por la zona de Arteixo cambiais rumbo hacia Ponteceso,
+        pero ¡OJO! no hay que llegar a Ponteceso, en algún momento del camino encontraréis señales
+        de Pazo de Sergude. Esperemos 🤞🏽.
+      </p>
+      <p class="py-2 text-sm">
+        Desde Coruña: Yo creo que todos sabréis llegar bien. Está entre Carballo y Ponteceso.
+      </p>
+      <p class="py-2 text-sm">
+        Desde otras partes: Google maps siempre ayuda a llegar a los sitios.
+      </p>
+      <div class="p-4"><img src="images/coche1.jpeg" alt="picture of a car" /></div>
+      <h3 class="py-4">En taxi</h3>
+      <p class="py-2 text-sm">
+        Es el mismo trayecto que en coche pero pagas el chofer que te lleva.
+      </p>
+      <h3 class="py-4">En bici</h3>
+      <p class="py-2 text-sm">No hace falta. No hay duchas en el pazo.</p>
+      <h3 class="py-4">Autocares</h3>
+      <p class="py-2 text-sm">
+        Vamos a poner autocares desde Coruña hasta el pazo para aquellos que no queráis conducir y
+        para empezar la fiesta ya en el bus. El punto de recogida lo tenéis en el mapa del final de
+        la página.
+      </p>
+    </section>
+    <section class="px-8">
+      <h2 class="pb-4 font-aegean text-lg">Dónde dormir</h2>
+    </section>
+  </div>
+</Layout>
