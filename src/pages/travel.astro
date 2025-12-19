@@ -1,0 +1,162 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+  <div class="relative h-[600px] bg-[url('/images/landscape.webp')] bg-cover bg-center">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div
+      class="relative z-10 flex h-full flex-col items-center justify-start gap-4 pt-20 text-white"
+    >
+      <h1 class="text-center font-aegean text-3xl uppercase tracking-widest">a Coruña</h1>
+      <h2 class="font-aegean">Cómo llegar, dónde dormir</h2>
+    </div>
+  </div>
+  <div class="flex flex-col gap-6 py-8">
+    <div class="bg-black p-4">
+      <h2 class="text-center font-aegean text-lg uppercase text-white">Como llegar</h2>
+    </div>
+    <section class="px-8">
+      <h3 class="pb-2 underline">En coche</h3>
+      <p class="text-md pb-2">
+        Desde Mallorca: Hay que salir de la isla en avión o en ferri. A partir de ahí, tenéis opción
+        de coche, tren o avión.
+      </p>
+      <p class="text-md pb-2">
+        Desde Coruña: Yo creo que todos sabréis llegar bien. Está entre Carballo y Ponteceso.
+      </p>
+      <p class="text-md pb-2">Google maps siempre ayuda a llegar a los sitios.</p>
+      <div class="p-4"><img src="images/coche1.jpeg" alt="picture of a car" /></div>
+
+      <h3 class="pb-2 underline">Autocares</h3>
+      <p class="text-md pb-2">
+        Vamos a poner autocares desde Coruña hasta el pazo para aquellos que no queráis conducir y
+        para empezar la fiesta ya en el bus. El punto de recogida lo tenéis en el mapa del final de
+        la página.
+      </p>
+    </section>
+    <div class="bg-black p-4">
+      <h2 class="text-center font-aegean text-lg uppercase text-white">Dónde dormir</h2>
+    </div>
+    <section class="px-8">
+      <p class="text-md pb-4">
+        Hemos hecho una lista con una variedad de hoteles en los que con nuestro código tendréis un
+        descuento. Para tener los códigos tenéis que pedirlo en el formulario de confirmar
+        asistencia.
+      </p>
+      <ul class="grid grid-cols-1 gap-6 p-4 md:grid-cols-2 lg:grid-cols-3">
+        <li>
+          <a
+            href="https://coruna.zenithoteles.com/es/?_gl=1*oskz8n*_gcl_au*MzE5MzA3NjQ0LjE3NjYxNDk0MDU.*_ga*MTQxMDI2MjI2Ni4xNzY2MTQ5NDAw*_ga_MJRPSQ4BYL*czE3NjYxNDkzOTkkbzEkZzEkdDE3NjYxNDk0MDUkajU5JGwwJGgxNjA4MDM5ODQ2&_ga=2.257683595.1097884304.1766149405-1410262266.1766149400"
+            class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+          >
+            <img
+              src="https://coruna.zenithoteles.com/img/theme/coruna/hotel/xlarge/Zonas-comunes-(7).jpg"
+              alt="Recepción del hotel Zenit Coruña"
+              class="h-48 w-full object-cover"
+            />
+
+            <div class="flex flex-col items-start gap-2 p-4">
+              <h3 class="font-aegean text-sm uppercase text-gray-900">Zenit Coruña</h3>
+              <p class="text-xs text-gray-500">
+                Hotel moderno en A Coruña, cerca del paseo marítimo.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.nh-collection.com/es/hotel/nh-collection-a-coruna-finisterre?campid=8435708&utm_campaign=nh_hotel&utm_source=bing&utm_medium=cpc&utm_id=710148911&utm_source_platform=sa360&msclkid=3a9a2e8b456217fa990d47ce082b54fc&gclid=3a9a2e8b456217fa990d47ce082b54fc&gclsrc=3p.ds&gad_source=7&gad_campaignid=19973330052&dclid=3a9a2e8b456217fa990d47ce082b54fc"
+            class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+          >
+            <img
+              src="https://img.nh-hotels.net/nLRyR/vJYld3/original/NH_Collection_Finisterre_Facade_Day_Trees.jpg?output-quality=80&resize=1600:*&background-color=white"
+              alt="Imagen del edificio del hotel NH Finisterre"
+              class="h-48 w-full object-cover"
+            />
+
+            <div class="flex flex-col items-start gap-2 p-4">
+              <h3 class="font-aegean text-sm uppercase text-gray-900">NH Finisterre</h3>
+              <p class="text-xs text-gray-500">
+                Hotel moderno en A Coruña, cerca del paseo marítimo.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.hilton.com/en/hotels/lcgacdi-doubletree-a-coruna/?arrivalDate=2025-12-19&departureDate=2025-12-20&flexibleDates=false&numRooms=1&numAdults=1&numChildren=0&room1ChildAges=&room1AdultAges=&sessionToken=2aa935fe-c868-4400-ad5e-ec3114b461ec"
+            class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+          >
+            <img
+              src="https://www.hilton.com/im/en/LCGACDI/15488690/maria-gimenez-y-alberto-ruiz-11.jpg?impolicy=crop&cw=5000&ch=2799&gravity=NorthWest&xposition=0&yposition=266&rw=768&rh=430"
+              alt="Imagen de una habitación del Double Tree by Hilton"
+              class="h-48 w-full object-cover"
+            />
+
+            <div class="flex flex-col items-start gap-2 p-4">
+              <h3 class="font-aegean text-sm uppercase text-gray-900">Double Tree by Hilton</h3>
+              <p class="text-xs text-gray-500">
+                Hotel moderno en A Coruña, cerca del paseo marítimo.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.melia.com/es/hoteles/espana/a-coruna/melia-maria-pita"
+            class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+          >
+            <img
+              src="https://dam.melia.com/melia/accounts/f8/4000018/projects/127/assets/9a/39299/0c3260d5b227aed583fa34fe3e46d2aa-1600783839.jpg?im=RegionOfInterestCrop=(1920,1282),regionOfInterest=(1476.5,985.5)"
+              alt="Imagen de una galería del Meliá de Maria Pita"
+              class="h-48 w-full object-cover"
+            />
+            <div class="flex flex-col items-start gap-2 p-4">
+              <h3 class="font-aegean text-sm uppercase text-gray-900">Meliá Maria Pita</h3>
+              <p class="text-xs text-gray-500">
+                Hotel moderno en A Coruña, cerca del paseo marítimo.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.eurostarshotels.com/eurostars-atlantico.html"
+            class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+          >
+            <img
+              src="https://media.booking-channel.com/api/hotels/1076/images/85.jpeg"
+              alt=""
+              class="h-48 w-full object-cover"
+            />
+            <div class="flex flex-col items-start gap-2 p-4">
+              <h3 class="font-aegean text-sm uppercase text-gray-900">Eurostars Atlántico</h3>
+              <p class="text-xs text-gray-500">
+                Hotel moderno en A Coruña, cerca del paseo marítimo.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.eurostarshotels.com/eurostars-blue-coruna.html"
+            class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+          >
+            <img
+              src="https://media.booking-channel.com/api/hotels/1325/images/34.jpeg"
+              alt=""
+              class="h-48 w-full object-cover"
+            />
+            <div class="flex flex-col items-start gap-2 p-4">
+              <h3 class="font-aegean text-sm uppercase text-gray-900">Eurostars Blue Coruña</h3>
+              <p class="text-xs text-gray-500">
+                Hotel moderno en A Coruña, cerca del paseo marítimo.
+              </p>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</Layout>

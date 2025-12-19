@@ -15,7 +15,7 @@ import Countdown from '../components/Countdown.astro';
         alt="picture of alejandra & jota"
       />
     </div>
-    <h1 class="mx-auto whitespace-nowrap pt-6 text-3xl text-primary">26 · 09 · 26</h1>
+    <h1 class="section-title mx-auto whitespace-nowrap pt-6 text-primary">26 · 09 · 26</h1>
   </section>
   <!-- Time line -->
   <section
@@ -26,7 +26,7 @@ import Countdown from '../components/Countdown.astro';
     <div
       class="relative z-10 flex flex-col items-center justify-center px-8 py-6 pt-12 text-center text-white"
     >
-      <h2 id="timeline-heading" class="text-center text-xl uppercase tracking-widest">timeline</h2>
+      <h2 id="timeline-heading" class="section-title">timeline</h2>
       <div class="flex justify-center py-6">
         <div
           class="flex h-[640px] w-[280px] flex-col justify-around gap-6 overflow-hidden shadow-md md:h-[760px] md:w-[360px]"
@@ -41,7 +41,7 @@ import Countdown from '../components/Countdown.astro';
   </section>
   <!-- Location -->
   <section class="flex flex-col gap-4 py-6 pb-8 pt-14">
-    <h2 class="pb-8 text-center text-xl uppercase tracking-widest text-primary">location</h2>
+    <h2 class="section-title pb-8 text-primary">localización</h2>
     <img
       class="mx-auto h-[450px] w-auto object-contain"
       src="images/sergude.webp"
@@ -55,12 +55,8 @@ import Countdown from '../components/Countdown.astro';
       >pazo de sergude</a
     >
     <div class="mx-auto pt-4">
-      <a
-        href="/travel"
-        aria-label="Information to get to the wedding venue"
-        class="inline-flex w-52 items-center justify-center bg-primary p-6 text-sm uppercase tracking-widest text-white"
-      >
-        Travel
+      <a href="/travel" aria-label="Information to get to the wedding venue" class="button">
+        Como llegar
       </a>
     </div>
   </section>
@@ -68,16 +64,14 @@ import Countdown from '../components/Countdown.astro';
   <section class="relative bg-[url('/images/banco.webp')] bg-cover bg-center bg-no-repeat pb-4">
     <div class="absolute inset-0 bg-black/60"></div>
     <div
-      class="relative z-10 flex flex-col items-center justify-center px-8 py-6 pt-12 text-center text-white"
+      class="relative z-10 flex flex-col items-center justify-center px-8 py-6 pt-12 text-center font-aegean text-white"
     >
       <Countdown />
     </div>
   </section>
   <!-- RSVP -->
   <section class="flex flex-col gap-4 py-6 pb-8 pt-14">
-    <h2 class="pb-8 text-center text-xl uppercase tracking-widest text-primary">
-      Confirmación de asistencia
-    </h2>
+    <h2 class="section-title pb-8 text-primary">Confirmación de asistencia</h2>
     <img
       class="mx-auto h-[335px] w-auto object-contain"
       src="images/rsvp.webp"
@@ -87,13 +81,7 @@ import Countdown from '../components/Countdown.astro';
       >aquí os dejamos un pequeño formulario
     </span>
     <div class="mx-auto pt-4">
-      <a
-        href="/rsvp"
-        aria-label="Form to rsvp the invitation"
-        class="inline-flex items-center justify-center bg-primary p-6 text-center text-sm uppercase tracking-widest text-white"
-      >
-        Confirmar asistencia
-      </a>
+      <a href="/rsvp" aria-label="Form to rsvp the invitation" class="button"> Asistencia </a>
     </div>
   </section>
 </Layout>

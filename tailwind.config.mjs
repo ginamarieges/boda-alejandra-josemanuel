@@ -5,9 +5,8 @@ export default {
     extend: {
       fontFamily: {
         aegean: ['tan-aegean', 'sans-serif'],
-        alumni: ['Alumni Sans Pinstripe', 'sans-serif'],
-        lexend: ['Lexend Mega', 'sans-serif'],
-        zalando: ['Zalando Sans Expanded', 'sans-serif'],
+        inter: ['Inter', 'sans-serif'],
+        instrument: ['Instrument Serif', 'sans-serif'],
         mono: ['Major Mono Display', 'sans-serif'],
       },
       colors: {
