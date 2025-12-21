@@ -1,0 +1,36 @@
+---
+
+---
+
+<div id="map" class="h-[400px] w-full md:h-[500px] md:shadow-xl"></div>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<script>
+  import L, { type LatLngExpression } from 'leaflet';
+  import { hotels } from '../data/hotels';
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const center: LatLngExpression = { lat: 43.36964273024766, lng: -8.404395701664019 };
+    const map = L.map('map').setView(center, 14);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    }).addTo(map);
+
+    hotels.forEach((hotel) => {
+      L.marker(hotel.coords).addTo(map).bindPopup(`
+          <div class="max-w-[250px]">
+            <h3 class="font-bold text-lg mb-2">${hotel.name}</h3>
+          </div>
+        `);
+    });
+  });
+</script>
+
+<style>
+  #map {
+    height: 100% !important;
+    min-height: 400px;
+  }
+</style>
