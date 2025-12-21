@@ -25,6 +25,25 @@
           </div>
         `);
     });
+    const redIcon = L.icon({
+      iconUrl:
+        'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-red.png',
+      shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/0.7.7/images/marker-shadow.png',
+      iconSize: [25, 41],
+      iconAnchor: [12, 41],
+      popupAnchor: [1, -34],
+      shadowSize: [41, 51],
+    });
+    L.marker({ lat: 43.36871180090217, lng: -8.402181103503759 }, { icon: redIcon }).addTo(map)
+      .bindPopup(`
+        <div class="max-w-[250px]">
+          <h3 class="font-bold text-lg text-blue-600">PARADA AUTOCARES</h3>
+          <p class="text-sm mb-3">
+            <strong>📍</strong> Obelisco<br>
+            <strong>🕒</strong> 16:00 - Recogida fin fiesta<br>
+          </p>
+        </div>
+      `);
   });
 </script>
 
