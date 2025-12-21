@@ -18,7 +18,6 @@
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     }).addTo(map);
 
-    // Añade TODOS los hoteles automáticamente
     hotels.forEach((hotel) => {
       L.marker(hotel.coords).addTo(map).bindPopup(`
           <div class="max-w-[250px]">
