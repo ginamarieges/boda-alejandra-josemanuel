@@ -7,13 +7,40 @@ import Countdown from '../components/Countdown.astro';
 
 <Layout>
   <!-- Home section -->
-  <section class="flex h-dvh flex-col items-center justify-center gap-10 py-8 pt-24">
-    <div class="flex w-full items-center justify-center px-6">
-      <img src="images/selfie.webp" alt="picture of alejandra & jota" />
+  <section
+    class="flex h-dvh flex-col items-center justify-center gap-10 py-8 pt-24 md:min-h-screen md:gap-8"
+  >
+    <div class="flex w-full items-center justify-center gap-6 px-6 md:gap-10">
+      <!-- Mobile -->
+      <img
+        src="images/selfie.webp"
+        alt="picture of alejandra & jota"
+        class="block max-h-[70vh] w-auto object-contain md:hidden"
+      />
+
+      <!-- Desktop -->
+      <img
+        src="images/mordisco.jpeg"
+        alt="picture of AJ"
+        class="hidden max-h-[45vh] w-auto object-contain md:block"
+      />
+
+      <img
+        src="images/banco.webp"
+        alt="picture of a landscape with AJ"
+        class="hidden max-h-[60vh] w-auto object-contain md:block"
+      />
+
+      <img
+        src="images/ascensor.jpeg"
+        alt="picture of alejandra & jota in the elevator"
+        class="hidden max-h-[45vh] w-auto object-contain md:block"
+      />
     </div>
 
-    <h1 class="whitespace-nowrap pt-6 font-bodoni text-3xl text-primary">26 · 09 · 2026</h1>
+    <h1 class="whitespace-nowrap pt-6 font-bodoni text-3xl text-primary md:pb-8">26 · 09 · 2026</h1>
   </section>
+
   <!-- Time line -->
   <section aria-labelledby="timeline-heading" class="bg-black">
     <div
@@ -32,26 +59,34 @@ import Countdown from '../components/Countdown.astro';
     </div>
   </section>
   <!-- Location -->
-  <section class="flex flex-col gap-4 py-6 pb-8 pt-14">
+  <section class="py-6 pb-8 pt-14">
     <h2 class="section-title pb-8 text-primary">localización</h2>
-    <div class="px-6">
-      <img
-        class="mx-auto h-[450px] w-auto object-contain"
-        src="images/sergude.webp"
-        alt="Entrance of Pazo de Sergude"
-      />
-    </div>
-    <a
-      target="_blank"
-      aria-label="Link to venue location"
-      class="text-md px-14 pt-4 text-center font-bodoni text-primary"
-      href="https://www.google.es/maps/place/Pazo+de+Sergude/@43.304573,-8.9045264,20231m/data=!3m1!1e3!4m6!3m5!1s0xd2e96435a9e12ed:0xd4b22c2560663f62!8m2!3d43.2451556!4d-8.8045251!16s%2Fg%2F11bccghkt9?entry=ttu&g_ep=EgoyMDI1MTIwMi4wIKXMDSoASAFQAw%3D%3D"
-      >Pazo de Sergude</a
-    >
-    <div class="mx-auto pt-4">
-      <a href="/travel" aria-label="Information to get to the wedding venue" class="button">
-        Viaje y dónde alojarse
-      </a>
+    <div class="flex flex-col gap-4 md:mx-auto md:flex-row md:justify-around md:py-8">
+      <div class="px-6">
+        <img
+          class="mx-auto h-[450px] object-contain md:h-[500px]"
+          src="images/sergude.webp"
+          alt="Entrance of Pazo de Sergude"
+        />
+      </div>
+      <div class="flex flex-col justify-center md:max-w-xl md:gap-4">
+        <p class="hidden md:block">
+          Vamos a celebrar por todo lo alto este evento en el Pazo de Sergude, un encantador pazo
+          situado en la provincia de Coruña de finales del S. XVII
+        </p>
+        <a
+          target="_blank"
+          aria-label="Link to venue location"
+          class="text-md px-14 pt-4 text-center font-bodoni text-primary md:hidden"
+          href="https://www.google.es/maps/place/Pazo+de+Sergude/@43.304573,-8.9045264,20231m/data=!3m1!1e3!4m6!3m5!1s0xd2e96435a9e12ed:0xd4b22c2560663f62!8m2!3d43.2451556!4d-8.8045251!16s%2Fg%2F11bccghkt9?entry=ttu&g_ep=EgoyMDI1MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+          >Pazo de Sergude</a
+        >
+        <div class="mx-auto pt-4">
+          <a href="/travel" aria-label="Information to get to the wedding venue" class="button">
+            Viaje y dónde alojarse
+          </a>
+        </div>
+      </div>
     </div>
   </section>
   <!-- Countdown -->
