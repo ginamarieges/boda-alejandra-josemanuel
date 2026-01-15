@@ -8,7 +8,6 @@ export default {
         montserrat: ['Montserrat', 'sans-serif'],
       },
       colors: {
-        // primary: '#0000FF',
         primary: '#000000',
       },
       maxWidth: {

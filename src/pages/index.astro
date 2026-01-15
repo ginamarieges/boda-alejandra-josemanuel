@@ -7,12 +7,12 @@ import Countdown from '../components/Countdown.astro';
 
 <Layout>
   <!-- Home section -->
-  <section class="flex min-h-screen flex-col items-center justify-center gap-10 py-8 pt-24">
+  <section class="flex h-dvh flex-col items-center justify-center gap-10 py-8 pt-24">
     <div class="flex w-full items-center justify-center px-6">
       <img src="images/selfie.webp" alt="picture of alejandra & jota" />
     </div>
 
-    <h1 class="whitespace-nowrap pt-6 text-3xl text-primary">26 · 09 · 26</h1>
+    <h1 class="whitespace-nowrap pt-6 font-bodoni text-3xl text-primary">26 · 09 · 26</h1>
   </section>
   <!-- Time line -->
   <section aria-labelledby="timeline-heading" class="bg-black">
@@ -34,11 +34,13 @@ import Countdown from '../components/Countdown.astro';
   <!-- Location -->
   <section class="flex flex-col gap-4 py-6 pb-8 pt-14">
     <h2 class="section-title pb-8 text-primary">localización</h2>
-    <img
-      class="mx-auto h-[450px] w-auto object-contain"
-      src="images/sergude.webp"
-      alt="Entrance of Pazo de Sergude"
-    />
+    <div class="px-6">
+      <img
+        class="mx-auto h-[450px] w-auto object-contain"
+        src="images/sergude.webp"
+        alt="Entrance of Pazo de Sergude"
+      />
+    </div>
     <a
       target="_blank"
       aria-label="Link to venue location"
@@ -64,11 +66,13 @@ import Countdown from '../components/Countdown.astro';
   <!-- RSVP -->
   <section class="flex flex-col gap-4 py-6 pb-8 pt-14">
     <h2 class="section-title pb-8 text-primary">Confirmación de asistencia</h2>
-    <img
-      class="mx-auto h-[335px] w-auto object-contain"
-      src="images/rsvp.webp"
-      alt="Entrance of Pazo de Sergude"
-    />
+    <div class="px-6">
+      <img
+        class="mx-auto h-[335px] w-auto object-contain"
+        src="images/rsvp.webp"
+        alt="Entrance of Pazo de Sergude"
+      />
+    </div>
     <div class="mx-auto pt-4">
       <a href="/rsvp" aria-label="Form to rsvp the invitation" class="button"> formulario </a>
     </div>
