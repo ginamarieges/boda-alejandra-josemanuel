@@ -10,23 +10,37 @@ interface BodaLayoutProps {
 
 const { pageTitle, pageDescription } = Astro.props as BodaLayoutProps;
 const fullPageTitle = pageTitle ? `${pageTitle} · AJ` : 'AJ';
+const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const ogImageUrl = new URL('/images/og-image.webp', Astro.site).toString();
 ---
 
 <html lang="es">
   <head>
+    <meta charset="utf-8" />
+    <meta
+      name="description"
+      content={pageDescription ?? 'Página de la boda de Alejandra y Jose Manuel'}
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>{fullPageTitle}</title>
+    <link rel="canonical" href={pageUrl} />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Alejandra & Jota" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <!--Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Montserrat&display=swap"
       rel="stylesheet"
     />
-    <meta charset="utf-8" />
-    <title>{fullPageTitle}</title>
-    <meta
-      name="description"
-      content={pageDescription ?? 'Página de la boda de Alejandra y Jose Manuel'}
-    />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
   </head>
   <body>
     <div class="flex h-dvh flex-col">
