@@ -31,11 +31,20 @@
     </div>
     <div class="flex flex-col gap-2">
       <label>¿Vas a venir acompañado/a?</label>
-      <select name="acompañante" required id="acompañante" class="w-full rounded-lg px-4 py-2">
+      <select name="partner" id="partner" class="w-full rounded-lg px-4 py-2">
         <option value="">Selecciona una opción</option>
         <option value="yes">Sí</option>
         <option value="no">No</option>
       </select>
+    </div>
+    <div class="flex flex-col gap-2">
+      <label>Si vienes acompañado ¿Cúal es el nombre de tu +1?</label>
+      <input
+        name="partner_name"
+        type="text"
+        class="w-full rounded-lg p-3"
+        placeholder="Marta Sanchez"
+      />
     </div>
     <div class="flex flex-col gap-2">
       <label>¿Tienes alguna alergia o intolerancia?</label>
@@ -48,7 +57,7 @@
     </div>
     <div class="flex flex-col gap-2">
       <label>¿Usarás los autobuses?</label>
-      <select name="bus" required class="w-full rounded-lg px-4 py-2">
+      <select name="bus" class="w-full rounded-lg px-4 py-2">
         <option value="">Selecciona una opción</option>
         <option value="yes">Sí, usaré los autobuses</option>
         <option value="no">No, iré por mi cuenta</option>
@@ -65,12 +74,17 @@
     </div>
     <div class="flex flex-col gap-2">
       <label>¿Estás interesado en que te pasemos más información de los hoteles?</label>
-      <select name="hotelDiscount" required class="w-full rounded-lg px-4 py-2">
+      <select name="hotelDiscount" class="w-full rounded-lg px-4 py-2">
         <option value="">Selecciona una opción</option>
         <option value="yes">Sí, envíamelos</option>
         <option value="no">No, gracias</option>
       </select>
     </div>
+    <p class="text-white">
+      Sabemos lo mucho que queréis a vuestros peques, pero por esta vez os pedimos que los dejéis
+      disfrutando de su propio plan. Nuestra boda será solo para mayores… ¡prometemos buena música,
+      risas y alguna copa!
+    </p>
     <button type="submit" class="button border border-white"> enviar </button>
   </div>
 </form>
