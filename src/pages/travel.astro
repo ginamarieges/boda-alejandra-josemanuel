@@ -1,76 +1,56 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Map from '../components/Map.astro';
-import { hotels } from '../data/hotels';
 ---
 
 <Layout>
-  <div class="relative h-[600px] bg-[url('/images/landscape.webp')] bg-cover bg-center">
+  <div class="relative min-h-screen bg-[url('/images/landscape.webp')] bg-cover bg-center">
     <div class="absolute inset-0 bg-black/60"></div>
-    <div
-      class="relative z-10 flex h-full flex-col items-center justify-start gap-4 pt-20 text-white"
-    >
-      <h1 class="text-center font-aegean text-3xl uppercase tracking-widest">a Coruña</h1>
-      <h2 class="font-aegean">Cómo llegar, dónde dormir</h2>
+
+    <div class="relative z-10 flex min-h-screen flex-col items-center justify-center text-white">
+      <h1 class="text-center font-bodoni text-3xl uppercase tracking-widest">a Coruña</h1>
     </div>
   </div>
+
   <div class="flex flex-col gap-6 py-8">
-    <div class="bg-black p-4">
-      <h2 class="text-center font-aegean text-lg uppercase text-white">Como llegar</h2>
-    </div>
     <section class="px-8">
-      <h3 class="pb-2 underline">En coche</h3>
-      <p class="text-md pb-2">
-        Desde Mallorca: Hay que salir de la isla en avión o en ferri. A partir de ahí, tenéis opción
-        de coche, tren o avión.
-      </p>
-      <p class="text-md pb-2">
-        Desde Coruña: Yo creo que todos sabréis llegar bien. Está entre Carballo y Ponteceso.
-      </p>
-      <p class="text-md pb-2">Google maps siempre ayuda a llegar a los sitios.</p>
-      <div class="p-4"><img src="/images/coche1.jpeg" alt="picture of a car" /></div>
-
-      <h3 class="pb-2 underline">Autocares</h3>
-      <p class="text-md pb-2">
-        Vamos a poner autocares desde Coruña hasta el pazo para aquellos que no queráis conducir y
-        para empezar la fiesta ya en el bus. El punto de recogida lo tenéis en el mapa del final de
-        la página.
-      </p>
-    </section>
-    <div class="bg-black p-4">
-      <h2 class="text-center font-aegean text-lg uppercase text-white">Dónde dormir</h2>
-    </div>
-    <section class="px-8">
+      <h2 class="pb-2 font-bodoni text-lg uppercase">Cómo llegar a A Coruña</h2>
       <p class="text-md pb-4">
-        Hemos hecho una lista con una variedad de hoteles en los que con nuestro código tendréis un
-        descuento. Para tener los códigos tenéis que pedirlo en el formulario de confirmar
-        asistencia.
+        Si vais a volar, hay aeropuerto en A Coruña y en Santiago. Si venís desde Mallorca, lo más
+        cómodo es volar al aeropuerto de Santiago y desde ahí coger coche u otro transporte hasta A
+        Coruña (alrededor de 45 minutos).
       </p>
-      <ul class="grid grid-cols-1 gap-6 p-4 md:grid-cols-2 lg:grid-cols-3">
-        {
-          hotels.map((hotel) => (
-            <li>
-              <a
-                href={hotel.url}
-                class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
-              >
-                <img src={hotel.image} alt={hotel.name} class="h-48 w-full object-cover" />
 
-                <div class="flex flex-col items-start gap-2 p-4">
-                  <h3 class="font-aegean text-sm uppercase text-gray-900">{hotel.name}</h3>
-                  <p class="text-xs text-gray-500">{hotel.description}</p>
-                </div>
-              </a>
-            </li>
-          ))
-        }
-      </ul>
+      <img
+        src="/images/coche1.jpeg"
+        class="mx-auto h-[450px] w-auto object-contain"
+        alt="picture of a car"
+      />
     </section>
-    <section class="flex flex-col gap-6 py-4">
-      <div class="bg-black p-4">
-        <h2 class="text-center font-aegean text-lg uppercase text-white">Ubicaciones</h2>
-      </div>
-      <Map />
+    <section class="px-8">
+      <h2 class="pb-2 font-bodoni text-lg uppercase">⁠Dónde alojarse</h2>
+      <p class="text-md pb-4">
+        En el mapa podéis ver varios hoteles con los que hemos acordado descuentos. Para que os
+        demos más información si estáis interesados tenéis que pedirlo en el formulario al confirmar
+        la asistencia.
+      </p>
+    </section>
+    <Map />
+    <section class="px-8">
+      <h2 class="pb-2 font-bodoni text-lg uppercase">Cómo llegar al Pazo</h2>
+      <p class="text-md pb-4">
+        El sábado saldrán autocares desde A Coruña hacia el Pazo de Sergude para aquellos que no
+        queráis conducir y queráis empezar la fiesta. El punto de recogida lo podéis ver en el mapa.
+      </p>
+      <p class="text-md pb-4">
+        Si preferís ir en coche el pazo tiene un parking privado donde podréis dejar vuestros
+        vehículos.
+      </p>
+      <img
+        class="mx-auto h-[450px] w-auto object-contain"
+        src="images/sergude.webp"
+        alt="Entrance of Pazo de Sergude"
+      />
     </section>
   </div>
 </Layout>
