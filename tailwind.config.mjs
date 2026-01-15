@@ -4,10 +4,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        aegean: ['tan-aegean', 'sans-serif'],
-        inter: ['Inter', 'sans-serif'],
-        instrument: ['Instrument Serif', 'sans-serif'],
-        mono: ['Major Mono Display', 'sans-serif'],
+        bodoni: ['Bodoni Moda', 'sans-serif'],
+        montserrat: ['Montserrat', 'sans-serif'],
       },
       colors: {
         // primary: '#0000FF',

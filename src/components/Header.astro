@@ -1,6 +1,9 @@
-<header class="py-4">
+<header
+  id="siteHeader"
+  class="fixed left-0 right-0 top-0 z-[9999] bg-white/80 py-4 backdrop-blur transition-opacity duration-300"
+>
   <div class="flex items-center px-4 pt-2">
-    <h1 class="flex-1 text-center font-aegean text-lg uppercase tracking-[0.15em] text-primary">
+    <h1 class="flex-1 text-center font-bodoni text-lg uppercase tracking-[0.15em] text-primary">
       Alejandra & jota
     </h1>
     <button
@@ -30,7 +33,7 @@
 
 <div
   id="mobileMenu"
-  class="fixed inset-0 z-40 flex hidden translate-x-full transform flex-col bg-primary px-6 pt-6 transition-transform duration-500 ease-out"
+  class="fixed inset-0 isolate z-[9999] flex hidden translate-x-full transform flex-col bg-primary px-6 pt-6 transition-transform duration-500 ease-out"
 >
   <div class="flex items-center justify-end text-white">
     <button
@@ -56,10 +59,9 @@
   </div>
 
   <nav class="flex flex-1 flex-col items-center justify-center gap-12 text-center text-white">
-    <a href="/" class="font-aegean text-lg tracking-widest no-underline">INICIO</a>
-    <a href="/travel" class="font-aegean text-lg tracking-widest no-underline">A CORUÑA</a>
-    <a href="/rsvp" class="font-aegean text-lg tracking-widest no-underline">ASISTENCIA</a>
-    <a href="/faqs" class="font-aegean text-lg tracking-widest no-underline">FAQS</a>
+    <a href="/" class="font-bodoni text-lg tracking-widest no-underline">INICIO</a>
+    <a href="/travel" class="font-bodoni text-lg tracking-widest no-underline">A CORUÑA</a>
+    <a href="/rsvp" class="font-bodoni text-lg tracking-widest no-underline">ASISTENCIA</a>
   </nav>
 </div>
 
@@ -67,6 +69,7 @@
   const openMenuButtonElement = document.getElementById('openMenuButton');
   const closeMenuButtonElement = document.getElementById('closeMenuButton');
   const mobileMenuElement = document.getElementById('mobileMenu');
+  const siteHeaderElement = document.getElementById('siteHeader');
   const navigationLinkElements = mobileMenuElement?.querySelectorAll('a');
 
   function openMobileMenu() {
@@ -74,12 +77,16 @@
     requestAnimationFrame(() => {
       mobileMenuElement?.classList.remove('translate-x-full');
     });
+
+    siteHeaderElement?.classList.add('opacity-0', 'pointer-events-none');
     openMenuButtonElement?.setAttribute('aria-expanded', 'true');
   }
 
   function closeMobileMenu() {
     mobileMenuElement?.classList.add('translate-x-full');
     openMenuButtonElement?.setAttribute('aria-expanded', 'false');
+
+    siteHeaderElement?.classList.remove('opacity-0', 'pointer-events-none');
 
     setTimeout(() => {
       mobileMenuElement?.classList.add('hidden');

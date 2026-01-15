@@ -12,15 +12,15 @@
 }
 
 html {
-  @apply font-inter;
+  @apply font-montserrat;
 }
 
 .section-title {
-  @apply text-center font-aegean text-xl uppercase tracking-widest;
+  @apply text-center font-bodoni text-xl uppercase;
 }
 
 .button {
-  @apply inline-flex w-full items-center justify-center bg-primary px-8 py-4 text-center font-aegean text-sm uppercase tracking-widest text-white;
+  @apply inline-flex w-full items-center justify-center bg-primary px-8 py-4 text-center font-bodoni text-sm uppercase text-white;
 }
 
 label {
