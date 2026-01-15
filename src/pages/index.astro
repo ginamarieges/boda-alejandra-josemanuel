@@ -7,34 +7,26 @@ import Countdown from '../components/Countdown.astro';
 
 <Layout>
   <!-- Home section -->
-  <section class="flex flex-col gap-4 py-8">
-    <div class="relative mx-auto w-fit">
-      <img
-        class="mx-auto h-[450px] w-auto object-contain"
-        src="images/selfie.webp"
-        alt="picture of alejandra & jota"
-      />
+  <section class="flex min-h-screen flex-col items-center justify-center gap-10 py-8 pt-24">
+    <div class="flex w-full items-center justify-center px-6">
+      <img src="images/selfie.webp" alt="picture of alejandra & jota" />
     </div>
-    <h1 class="section-title mx-auto whitespace-nowrap pt-6 text-primary">26 · 09 · 26</h1>
+
+    <h1 class="whitespace-nowrap pt-6 text-3xl text-primary">26 · 09 · 26</h1>
   </section>
   <!-- Time line -->
-  <section
-    aria-labelledby="timeline-heading"
-    class="relative bg-[url('/images/puerto.jpeg')] bg-cover bg-left bg-no-repeat"
-  >
-    <div class="absolute inset-0 bg-black/60"></div>
+  <section aria-labelledby="timeline-heading" class="bg-black">
     <div
       class="relative z-10 flex flex-col items-center justify-center px-8 py-6 pt-12 text-center text-white"
     >
-      <h2 id="timeline-heading" class="section-title">timeline</h2>
       <div class="flex justify-center py-6">
         <div
           class="flex h-[640px] w-[280px] flex-col justify-around gap-6 overflow-hidden shadow-md md:h-[760px] md:w-[360px]"
         >
-          <TimelineItem time="5:00 PM" title="Do" align="right" />
-          <TimelineItem time="6:00 PM" title="Eat" align="left" />
-          <TimelineItem time="7:00 PM" title="Drink" align="right" />
-          <TimelineItem time="8:00 PM" title="Party" align="left" />
+          <TimelineItem time="5:30 PM" title="Do" align="right" />
+          <TimelineItem time="6:30 PM" title="Eat" align="left" />
+          <TimelineItem time="8:30 PM" title="Drink" align="right" />
+          <TimelineItem time="10:00 PM" title="Party" align="left" />
         </div>
       </div>
     </div>
@@ -50,13 +42,13 @@ import Countdown from '../components/Countdown.astro';
     <a
       target="_blank"
       aria-label="Link to venue location"
-      class="text-md px-14 pt-4 text-center font-mono text-primary"
+      class="text-md px-14 pt-4 text-center font-bodoni text-primary"
       href="https://www.google.es/maps/place/Pazo+de+Sergude/@43.304573,-8.9045264,20231m/data=!3m1!1e3!4m6!3m5!1s0xd2e96435a9e12ed:0xd4b22c2560663f62!8m2!3d43.2451556!4d-8.8045251!16s%2Fg%2F11bccghkt9?entry=ttu&g_ep=EgoyMDI1MTIwMi4wIKXMDSoASAFQAw%3D%3D"
-      >pazo de sergude</a
+      >Pazo de Sergude</a
     >
     <div class="mx-auto pt-4">
       <a href="/travel" aria-label="Information to get to the wedding venue" class="button">
-        Como llegar
+        Viaje y dónde alojarse
       </a>
     </div>
   </section>
@@ -64,7 +56,7 @@ import Countdown from '../components/Countdown.astro';
   <section class="relative bg-[url('/images/banco.webp')] bg-cover bg-center bg-no-repeat pb-4">
     <div class="absolute inset-0 bg-black/60"></div>
     <div
-      class="relative z-10 flex flex-col items-center justify-center px-8 py-6 pt-12 text-center font-aegean text-white"
+      class="relative z-10 flex flex-col items-center justify-center px-8 py-6 pt-12 text-center font-bodoni text-white"
     >
       <Countdown />
     </div>
@@ -77,11 +69,8 @@ import Countdown from '../components/Countdown.astro';
       src="images/rsvp.webp"
       alt="Entrance of Pazo de Sergude"
     />
-    <span class="text-md px-14 pt-4 text-center font-mono text-primary"
-      >aquí os dejamos un pequeño formulario
-    </span>
     <div class="mx-auto pt-4">
-      <a href="/rsvp" aria-label="Form to rsvp the invitation" class="button"> Asistencia </a>
+      <a href="/rsvp" aria-label="Form to rsvp the invitation" class="button"> formulario </a>
     </div>
   </section>
 </Layout>
