@@ -11,7 +11,7 @@ interface BodaLayoutProps {
 const { pageTitle, pageDescription } = Astro.props as BodaLayoutProps;
 const fullPageTitle = pageTitle ? `${pageTitle} · AJ` : 'AJ';
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
-const ogImageUrl = new URL('/images/og-image.webp', Astro.site).toString();
+const ogImageUrl = new URL('/images/og-image.jpg', Astro.site).toString();
 ---
 
 <html lang="es">
