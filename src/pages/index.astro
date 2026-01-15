@@ -61,7 +61,9 @@ import Countdown from '../components/Countdown.astro';
   <!-- Location -->
   <section class="py-6 pb-8 pt-14">
     <h2 class="section-title pb-8 text-primary">localización</h2>
-    <div class="flex flex-col gap-4 md:mx-auto md:flex-row md:justify-around md:py-8">
+    <div
+      class="flex max-w-6xl flex-col gap-4 md:mx-auto md:flex-row md:justify-around md:px-6 md:py-8"
+    >
       <div class="px-6">
         <img
           class="mx-auto h-[450px] object-contain md:h-[500px]"
@@ -70,9 +72,9 @@ import Countdown from '../components/Countdown.astro';
         />
       </div>
       <div class="flex flex-col justify-center md:max-w-xl md:gap-4">
-        <p class="hidden md:block">
+        <p class="hidden md:block md:max-w-96 md:text-center">
           Vamos a celebrar por todo lo alto este evento en el Pazo de Sergude, un encantador pazo
-          situado en la provincia de Coruña de finales del S. XVII
+          situado en la provincia de Coruña de finales del S. XVII.
         </p>
         <a
           target="_blank"
@@ -99,17 +101,29 @@ import Countdown from '../components/Countdown.astro';
     </div>
   </section>
   <!-- RSVP -->
-  <section class="flex flex-col gap-4 py-6 pb-8 pt-14">
+  <section class="py-6 pb-8 pt-14">
     <h2 class="section-title pb-8 text-primary">Confirmación de asistencia</h2>
-    <div class="px-6">
-      <img
-        class="mx-auto h-[335px] w-auto object-contain"
-        src="images/rsvp.webp"
-        alt="Entrance of Pazo de Sergude"
-      />
-    </div>
-    <div class="mx-auto pt-4">
-      <a href="/rsvp" aria-label="Form to rsvp the invitation" class="button"> formulario </a>
+
+    <div
+      class="mx-auto flex max-w-6xl flex-col items-center gap-6 px-6 md:flex-row md:justify-around md:gap-12 md:py-8"
+    >
+      <div>
+        <img
+          class="mx-auto h-[335px] w-auto object-contain"
+          src="images/rsvp.webp"
+          alt="Formulario de confirmación"
+        />
+      </div>
+
+      <div class="flex flex-col justify-center pt-4 md:max-w-xl md:gap-4">
+        <p class="hidden md:block md:max-w-96 md:text-center">
+          Tenemos muchas ganas de que este día salga perfecto y para ello os necesitamos! Por favor
+          rellenar el siguiente formulario para poder tener todas las necesidades en cuenta!
+        </p>
+        <div class="mx-auto pt-4">
+          <a href="/rsvp" aria-label="Form to rsvp the invitation" class="button"> formulario </a>
+        </div>
+      </div>
     </div>
   </section>
 </Layout>
