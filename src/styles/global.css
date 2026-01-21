@@ -16,7 +16,7 @@ html {
 }
 
 .section-title {
-  @apply text-center font-bodoni text-xl uppercase md:text-3xl;
+  @apply text-center font-bodoni text-3xl uppercase md:pt-4 md:text-5xl;
 }
 
 .button {
