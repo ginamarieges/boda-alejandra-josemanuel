@@ -5,11 +5,11 @@ import RsvpForm from '../components/RsvpForm.astro';
 
 <Layout pageTitle="Asistencia">
   <section
-    class="relative bg-[url('/images/puerto.jpeg')] bg-right px-8 py-6 pt-20"
+    class="relative bg-[url('/images/puerto.jpeg')] px-8 py-6 pt-20 md:bg-cover md:bg-center"
     aria-labelledby="RSVP-heading"
   >
     <div class="absolute inset-0 bg-black/60"></div>
-    <div class="relative z-10 flex flex-col items-center justify-center gap-6 py-8 text-white">
+    <div class="relative z-10 flex flex-col gap-6 py-8 text-white">
       <h2 id="RSVP-heading" class="section-title">Confirmación de asistencia</h2>
       <RsvpForm />
     </div>

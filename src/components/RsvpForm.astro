@@ -1,90 +1,125 @@
-<form method="POST" name="rsvp-wedding" data-netlify="true" class="mx-auto max-w-md rounded-lg p-4">
+<form
+  method="POST"
+  name="rsvp-wedding"
+  data-netlify="true"
+  class="mx-auto max-w-4xl rounded-lg p-4 md:pt-16"
+>
   <div class="flex flex-col gap-8 text-black">
     <input type="hidden" name="form-name" value="rsvp-wedding" />
-    <div class="flex flex-col gap-2">
-      <label>Nombre y Apellidos</label>
-      <input
-        name="fullName"
-        required
-        type="text"
-        class="w-full rounded-lg p-3"
-        placeholder="Introduce tu nombre"
-      />
+
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-20">
+      <div class="flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <label class="text-white">Nombre y Apellidos</label>
+          <input
+            name="fullName"
+            required
+            type="text"
+            class="w-full rounded-lg p-3"
+            placeholder="Introduce tu nombre"
+          />
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label class="text-white">Email</label>
+          <input
+            name="email"
+            required
+            type="email"
+            class="w-full rounded-lg p-3"
+            placeholder="tu@email.com"
+          />
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label class="text-white">¿Confirmas tu asistencia?</label>
+          <select name="attending" required class="w-full rounded-lg px-4 py-3">
+            <option value="">Selecciona una opción</option>
+            <option value="yes">Sí, asistiré</option>
+            <option value="no">No podré asistir</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label class="text-white">¿Vas a venir acompañado/a?</label>
+          <select name="partner" id="partner" class="w-full rounded-lg px-4 py-3">
+            <option value="">Selecciona una opción</option>
+            <option value="yes">Sí</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label class="text-white">Si vienes acompañado ¿Cuál es el nombre de tu +1?</label>
+          <input
+            name="partner_name"
+            type="text"
+            class="w-full rounded-lg p-3"
+            placeholder="Marta Sánchez"
+          />
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <label class="text-white">¿Tienes alguna alergia o intolerancia?</label>
+          <input
+            name="allergies"
+            type="text"
+            class="w-full rounded-lg p-3"
+            placeholder="Ej: Gluten, frutos secos, mariscos..."
+          />
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label class="text-white">¿Usarás los autobuses?</label>
+          <select name="bus" class="w-full rounded-lg px-4 py-3">
+            <option value="">Selecciona una opción</option>
+            <option value="yes">Sí, usaré los autobuses</option>
+            <option value="no">No, iré por mi cuenta</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label class="text-white">Dinos una canción que no puede faltar</label>
+          <input
+            name="song"
+            type="text"
+            class="w-full rounded-lg p-3"
+            placeholder="Ej: 'Perfect' - Ed Sheeran"
+          />
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label class="text-white"
+            >¿Estás interesado en que te pasemos más información de los hoteles?</label
+          >
+          <select name="hotelDiscount" class="w-full rounded-lg px-4 py-3">
+            <option value="">Selecciona una opción</option>
+            <option value="yes">Sí, envíamelos</option>
+            <option value="no">No, gracias</option>
+          </select>
+        </div>
+        <div class="flex flex-col gap-2">
+          <label class="text-white"
+            >Estamos pensando en jugar un torneo de golf el viernes por la mañana previo a la boda,
+            ¿Te apetecaria jugarlo?</label
+          >
+          <select name="golf" class="w-full rounded-lg px-4 py-3">
+            <option value="">Selecciona una opción</option>
+            <option value="yes">Sí!</option>
+            <option value="no">No, gracias</option>
+          </select>
+        </div>
+      </div>
     </div>
-    <div class="flex flex-col gap-2">
-      <label>Email</label>
-      <input
-        name="email"
-        required
-        type="email"
-        class="w-full rounded-lg p-3"
-        placeholder="tu@email.com"
-      />
-    </div>
-    <div class="flex flex-col gap-2">
-      <label>¿Confirmas tu asistencia?</label>
-      <select name="attending" required class="w-full rounded-lg px-4 py-2">
-        <option value="">Selecciona una opción</option>
-        <option value="yes">Sí, asistiré</option>
-        <option value="no">No podré asistir</option>
-      </select>
-    </div>
-    <div class="flex flex-col gap-2">
-      <label>¿Vas a venir acompañado/a?</label>
-      <select name="partner" id="partner" class="w-full rounded-lg px-4 py-2">
-        <option value="">Selecciona una opción</option>
-        <option value="yes">Sí</option>
-        <option value="no">No</option>
-      </select>
-    </div>
-    <div class="flex flex-col gap-2">
-      <label>Si vienes acompañado ¿Cúal es el nombre de tu +1?</label>
-      <input
-        name="partner_name"
-        type="text"
-        class="w-full rounded-lg p-3"
-        placeholder="Marta Sánchez"
-      />
-    </div>
-    <div class="flex flex-col gap-2">
-      <label>¿Tienes alguna alergia o intolerancia?</label>
-      <input
-        name="allergies"
-        type="text"
-        class="w-full rounded-lg p-3"
-        placeholder="Ej: Gluten, frutos secos, mariscos..."
-      />
-    </div>
-    <div class="flex flex-col gap-2">
-      <label>¿Usarás los autobuses?</label>
-      <select name="bus" class="w-full rounded-lg px-4 py-2">
-        <option value="">Selecciona una opción</option>
-        <option value="yes">Sí, usaré los autobuses</option>
-        <option value="no">No, iré por mi cuenta</option>
-      </select>
-    </div>
-    <div class="flex flex-col gap-2">
-      <label>Dinos una canción que no puede faltar</label>
-      <input
-        name="song"
-        type="text"
-        class="w-full rounded-lg p-3"
-        placeholder="Ej: 'Perfect' - Ed Sheeran"
-      />
-    </div>
-    <div class="flex flex-col gap-2">
-      <label>¿Estás interesado en que te pasemos más información de los hoteles?</label>
-      <select name="hotelDiscount" class="w-full rounded-lg px-4 py-2">
-        <option value="">Selecciona una opción</option>
-        <option value="yes">Sí, envíamelos</option>
-        <option value="no">No, gracias</option>
-      </select>
-    </div>
-    <p class="text-white">
+
+    <p class="mt-4 text-white">
       Sabemos lo mucho que queréis a vuestros peques, pero por esta vez os pedimos que los dejéis
       disfrutando de su propio plan. Nuestra boda será solo para mayores… ¡prometemos buena música,
       risas y alguna copa!
     </p>
+
     <button type="submit" class="button border border-white"> enviar </button>
   </div>
 </form>
